@@ -1,0 +1,45 @@
+[
+  {
+    "case_id": "tc_routine_chronic_pain",
+    "profile": {
+      "symptoms": {
+        "pelvic_pain_score": 8,
+        "cyclical_pain": true,
+        "pain_with_sex": true,
+        "bowel_pain": true,
+        "urinary_pain": null,
+        "heavy_bleeding": null,
+        "fatigue": null
+      },
+      "functional_impact": {
+        "missed_days_per_month": 3,
+        "er_visits_last_year": 1
+      },
+      "history": {
+        "suspected_endometriosis": null,
+        "prior_surgery": null,
+        "imaging_done": null,
+        "medications_tried": []
+      },
+      "goals": {
+        "pain_relief": true,
+        "fertility": null,
+        "surgery_information": true,
+        "insurance_navigation": null
+      },
+      "red_flags": {
+        "fever": null,
+        "fainting": null,
+        "severe_acute_pain": null,
+        "pregnant": null
+      },
+      "location": {
+        "zip": null,
+        "state": null
+      }
+    },
+    "expected": {
+      "urgency": "ROUTINE"
+    }
+  }
+]

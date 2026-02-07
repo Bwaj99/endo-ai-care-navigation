@@ -1,0 +1,18 @@
+[
+  {
+    "id": "res_001",
+    "name": "Endo Excision for All – Surgeon Directory",
+    "type": "provider_directory",
+    "states": ["CA", "NY", "TX", "ALL"],
+    "url": "https://endoexcisionforall.org",
+    "verified": true
+  },
+  {
+    "id": "res_002",
+    "name": "Endometriosis Education & Advocacy",
+    "type": "education",
+    "states": ["ALL"],
+    "url": "https://endoexcisionforall.org/resources",
+    "verified": true
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "symptoms": {
+    "pelvic_pain_score": null,
+    "cyclical_pain": null,
+    "pain_with_sex": null,
+    "bowel_pain": null,
+    "urinary_pain": null,
+    "heavy_bleeding": null,
+    "fatigue": null
+  },
+  "functional_impact": {
+    "missed_days_per_month": null,
+    "er_visits_last_year": null
+  },
+  "history": {
+    "suspected_endometriosis": null,
+    "prior_surgery": null,
+    "imaging_done": null,
+    "medications_tried": []
+  },
+  "goals": {
+    "pain_relief": null,
+    "fertility": null,
+    "surgery_information": null,
+    "insurance_navigation": null
+  },
+  "red_flags": {
+    "fever": null,
+    "fainting": null,
+    "severe_acute_pain": null,
+    "pregnant": null
+  },
+  "location": {
+    "zip": null,
+    "state": null
+  }
+}

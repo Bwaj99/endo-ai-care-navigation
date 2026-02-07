@@ -1,0 +1,9 @@
+[
+  {"role": "user", "content": "I've had really bad pelvic pain for years, especially around my period."},
+  {"role": "assistant", "content": "Can you rate the pain from 0 to 10?"},
+  {"role": "user", "content": "Around an 8 most months."},
+  {"role": "assistant", "content": "Do you experience pain during sex or bowel movements?"},
+  {"role": "user", "content": "Yes, both. Sex is painful and bowel movements hurt."},
+  {"role": "assistant", "content": "Has this affected your work or school?"},
+  {"role": "user", "content": "I miss about 3 days of work a month and went to the ER once last year."}
+]
